@@ -1,0 +1,23 @@
+{
+  "name": "basics-of-web-testing-with-playwright",
+  "version": "1.0.0",
+  "description": "👋 Welcome!",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nimairodrigues/basics-of-web-testing-with-playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nimairodrigues/basics-of-web-testing-with-playwright/issues"
+  },
+  "homepage": "https://github.com/nimairodrigues/basics-of-web-testing-with-playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.11"
+  }
+}
