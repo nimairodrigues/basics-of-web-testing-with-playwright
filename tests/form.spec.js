@@ -16,7 +16,7 @@ test.describe('testes tat ctc', () => {
         await page.locator('#open-text-area').fill('Qualquer coisa')
         await page.locator('[type="submit"]').click()
         await expect(page.locator('.success')).toBeVisible()
-        await expect(page.locator('.success'), "erro").toHaveText('Message successfully sents.')
+        await expect(page.locator('.success'), "erro").toHaveText('Message successfully sent.')
     })
 
     test('testando envio form vazio', async ({page}) => {
